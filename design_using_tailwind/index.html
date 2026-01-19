@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lahari Jetty | Personal Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body
+    class="bg-gradient-to-br from-[#0f0c29] via-[#302b63] to-[#24243e] bg-[length:400%_400%] animate-gradient-bg text-white min-h-screen overflow-x-hidden font-outfit">
+    <div class="grid grid-cols-1 md:grid-cols-[350px_1fr] min-h-screen w-full">
+        <aside
+            class="relative h-auto md:h-screen p-8 md:p-12 flex flex-col items-center md:sticky top-0 bg-white/5 backdrop-blur-[20px] border-b md:border-b-0 md:border-r border-white/10 z-[1000]">
+            <div
+                class="absolute w-[200px] h-[200px] bg-accent blur-[80px] opacity-10 rounded-full -z-10 animate-move top-[10%]">
+            </div>
+            <header class="text-center p-4 animate-fade-in-up mb-8">
+                <div class="flex flex-col items-center gap-4 mb-2">
+                    <img src="profile_picture.jpg" alt="Lahari Jetty Profile"
+                        class="w-[120px] h-[120px] rounded-full object-cover border-3 border-accent shadow-[0_0_20px_rgba(255,215,0,0.3)] transition-transform duration-300 hover:scale-110 hover:rotate-5">
+                    <h1 id="main-heading"
+                        class="text-[2.5rem] font-bold tracking-[-1px] mb-0 bg-gradient-to-r from-white to-accent bg-clip-text text-transparent relative animate-shimmer bg-[length:200%_auto]">
+                        Lahari Jetty</h1>
+                </div>
+                <p class="text-base font-light opacity-70 tracking-[2px] uppercase mt-2">Engineering Intern</p>
+            </header>
+
+            <nav class="flex flex-row md:flex-col justify-center flex-wrap gap-2 md:gap-6 w-full md:mt-8">
+                <a href="#home"
+                    class="text-white no-underline text-base md:text-sm font-normal tracking-[1px] uppercase p-4 md:p-4 rounded-xl transition-all duration-300 border border-transparent text-center hover:bg-white/10 hover:border-white/10 hover:translate-x-1.25 hover:text-accent">Home</a>
+                <a href="#blog"
+                    class="text-white no-underline text-base md:text-sm font-normal tracking-[1px] uppercase p-4 md:p-4 rounded-xl transition-all duration-300 border border-transparent text-center hover:bg-white/10 hover:border-white/10 hover:translate-x-1.25 hover:text-accent">Blog</a>
+                <a href="#contact"
+                    class="text-white no-underline text-base md:text-sm font-normal tracking-[1px] uppercase p-4 md:p-4 rounded-xl transition-all duration-300 border border-transparent text-center hover:bg-white/10 hover:border-white/10 hover:translate-x-1.25 hover:text-accent">Contact</a>
+                <a href="#about"
+                    class="text-white no-underline text-base md:text-sm font-normal tracking-[1px] uppercase p-4 md:p-4 rounded-xl transition-all duration-300 border border-transparent text-center hover:bg-white/10 hover:border-white/10 hover:translate-x-1.25 hover:text-accent">About</a>
+            </nav>
+        </aside>
+
+        <main class="p-12 md:p-20 md:px-[10%] flex flex-col gap-[10vh]">
+            <section id="home" class="scroll-mt-20">
+                <h2 class="text-[1.8rem] mb-6 color-accent uppercase tracking-[2px] pl-2 text-accent">Home</h2>
+                <div class="glass-box text-[1.2rem] leading-[1.6] text-white/90">
+                    <p>I am Lahari Jetty, currently in my final year of B.Tech CSE at MNNIT, and I’m passionate about
+                        building a career as a software developer.</p>
+                </div>
+            </section>
+
+            <section id="blog" class="scroll-mt-20">
+                <h2 class="text-[1.8rem] mb-6 color-accent uppercase tracking-[2px] pl-2 text-accent">Blog</h2>
+                <div class="glass-box text-[1.2rem] leading-[1.6] text-white/90">
+                    <p>I am an SDE Intern at Clear in Bengaluru.</p>
+                </div>
+            </section>
+
+            <section id="contact" class="scroll-mt-20">
+                <h2 class="text-[1.8rem] mb-6 color-accent uppercase tracking-[2px] pl-2 text-accent">Contact</h2>
+                <div
+                    class="glass-box text-[1.2rem] leading-[1.6] text-white/90 grid grid-cols-1 md:grid-cols-[15rem_1fr] gap-4 items-center">
+                    <p><strong>E-Mail:</strong></p>
+                    <p>lahari.jetty@clear.in</p>
+                    <p><strong>Mobile Number:</strong></p>
+                    <p>xxxxxxxxxx</p>
+                </div>
+            </section>
+
+            <section id="about" class="scroll-mt-20">
+                <h2 class="text-[1.8rem] mb-6 color-accent uppercase tracking-[2px] pl-2 text-accent">About</h2>
+                <div class="glass-box text-[1.2rem] leading-[1.6] text-white/90">
+                    <p>I am an NCC cadet and I also love playing badminton.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
